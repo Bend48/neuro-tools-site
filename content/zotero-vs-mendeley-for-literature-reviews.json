@@ -1,0 +1,205 @@
+{
+  "slug": "zotero-vs-mendeley-for-literature-reviews",
+  "primary_keyword": "zotero vs mendeley for literature reviews",
+  "secondary_keywords": [
+    "zotero or mendeley for thesis",
+    "best reference manager for literature review",
+    "zotero vs mendeley psychology",
+    "mendeley vs zotero comparison"
+  ],
+  "title": "Zotero vs Mendeley for Literature Reviews",
+  "meta_title": "Zotero vs Mendeley for Literature Reviews (2026)",
+  "meta_description": "A side-by-side comparison of Zotero and Mendeley for psychology and neuroscience literature reviews, covering features, pricing, and workflow fit.",
+  "page_type": "comparison",
+  "intro_summary": "Zotero is the stronger choice for most psychology and neuroscience students running a literature review. It is free, open-source, and supports shared group libraries at no cost. Mendeley is worth considering if your lab already uses it or you want built-in PDF annotation without plugins.",
+  "audience": "Psychology and neuroscience students working on literature reviews, thesis projects, or systematic reviews",
+  "intent_type": "commercial",
+  "top_picks": {
+    "overall": {
+      "tool_name": "Zotero",
+      "reason": "Free, open-source, and built for collaborative library sharing — the best default for literature reviews."
+    },
+    "budget": {
+      "tool_name": "Zotero",
+      "reason": "Completely free with unlimited group library sharing and broad platform support."
+    },
+    "power_user": {
+      "tool_name": "Zotero",
+      "reason": "Plugin ecosystem (Better BibTeX, ZotMoov) and advanced tagging give power users more control."
+    }
+  },
+  "comparison_rows": [
+    {
+      "tool": "Zotero",
+      "best_for": "Most literature-review workflows",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "iOS",
+        "Android"
+      ],
+      "strength": "Unlimited free group libraries and a large plugin ecosystem for customization",
+      "weakness": "Interface looks dated; built-in PDF reader is newer and less mature than Mendeley's",
+      "my_pick": "yes",
+      "source_url": "https://www.zotero.org/"
+    },
+    {
+      "tool": "Mendeley",
+      "best_for": "Students who want built-in PDF annotation and an Elsevier-connected workflow",
+      "price": "Free (basic)",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "iOS",
+        "Android"
+      ],
+      "strength": "Integrated PDF reader with highlighting and annotation; real-time sync via Mendeley Cite",
+      "weakness": "Mendeley Desktop is no longer available for new downloads; smaller plugin ecosystem",
+      "my_pick": "conditional",
+      "source_url": "https://www.mendeley.com/"
+    }
+  ],
+  "tool_cards": [
+    {
+      "tool_name": "Zotero",
+      "best_for": "Psychology and neuroscience students running literature reviews or writing a thesis",
+      "pros": [
+        "Free to collect, organize, cite, and share research across Mac, Windows, and Linux",
+        "Unlimited people can share group libraries at no cost — ideal for lab teams and review groups",
+        "Browser connector saves references from Google Scholar, PsycINFO, and PubMed in one click",
+        "Integrates with Word, LibreOffice, and Google Docs for in-document citation",
+        "Large plugin ecosystem lets you customize the workflow (Better BibTeX, ZotMoov, Zotero OCR)"
+      ],
+      "cons": [
+        "Interface is functional but not visually polished",
+        "Free cloud storage is limited to 300 MB — PDF-heavy users may need a paid plan or workaround",
+        "Mobile apps on iOS and Android are relatively new and still maturing"
+      ],
+      "pricing": "Free (300 MB cloud sync); paid plans from $20/yr for additional storage",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "iOS",
+        "Android"
+      ],
+      "learning_curve": "medium",
+      "source_url": "https://www.zotero.org/",
+      "your_verdict": "The safest default for a literature review. The free group-library feature alone makes it the better pick for collaborative projects, and the plugin ecosystem fills any gaps."
+    },
+    {
+      "tool_name": "Mendeley",
+      "best_for": "Students who want a simple PDF reading and annotation workflow in one app",
+      "pros": [
+        "Built-in PDF reader lets you highlight and annotate without leaving the app",
+        "Organize references with collections and tags — intuitive for visual thinkers",
+        "Mendeley Cite provides real-time sync when inserting citations in Word",
+        "Free tier includes 2 GB of cloud storage — more generous than Zotero's default"
+      ],
+      "cons": [
+        "Mendeley Desktop remains available but is no longer offered for new downloads — the web-based Reference Manager is now the primary interface",
+        "Plugin and add-on ecosystem is much smaller than Zotero's",
+        "Owned by Elsevier, which raises data-privacy concerns for some researchers"
+      ],
+      "pricing": "Free (2 GB cloud); institutional plans available",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "iOS",
+        "Android"
+      ],
+      "learning_curve": "low",
+      "source_url": "https://www.mendeley.com/",
+      "your_verdict": "A decent choice if your supervisor or lab already uses it, but Zotero's free collaboration features and plugin flexibility give it the edge for most literature-review work."
+    }
+  ],
+  "verdict_by_use_case": [
+    {
+      "use_case": "You are starting a thesis literature review from scratch",
+      "recommended_tool": "Zotero",
+      "reason": "Free group libraries make it easy to share sources with your advisor, and plugins let you fine-tune the workflow as your library grows."
+    },
+    {
+      "use_case": "Your lab or department already standardized on Mendeley",
+      "recommended_tool": "Mendeley",
+      "reason": "Switching tools mid-project adds friction. If everyone shares Mendeley libraries, staying consistent is worth it."
+    },
+    {
+      "use_case": "You annotate PDFs heavily while reading",
+      "recommended_tool": "Mendeley",
+      "reason": "Mendeley's built-in PDF annotation is more mature, though Zotero's newer PDF reader is catching up."
+    },
+    {
+      "use_case": "You collaborate with researchers on different platforms",
+      "recommended_tool": "Zotero",
+      "reason": "Unlimited free group libraries and Word, LibreOffice, and Google Docs integration cover virtually every collaboration scenario."
+    }
+  ],
+  "workflow_steps": [
+    {
+      "step": 1,
+      "action": "Install Zotero on your computer and add the browser connector extension to Chrome or Firefox.",
+      "recommended_tool": "Zotero"
+    },
+    {
+      "step": 2,
+      "action": "Create a shared group library for your literature review so your advisor or co-authors can access the same references.",
+      "recommended_tool": "Zotero"
+    },
+    {
+      "step": 3,
+      "action": "Set your default citation style to APA 7th Edition (or whichever format your program requires)."
+    },
+    {
+      "step": 4,
+      "action": "Use the browser connector to save papers directly from PsycINFO, PubMed, or Google Scholar into your review collection."
+    },
+    {
+      "step": 5,
+      "action": "Tag each reference by theme, methodology, or thesis chapter to make retrieval fast during writing."
+    },
+    {
+      "step": 6,
+      "action": "Install the Word or Google Docs plugin and insert citations as you draft each section of your review."
+    }
+  ],
+  "faq_items": [
+    {
+      "question": "Is Zotero really free for literature reviews?",
+      "answer": "Yes. Zotero is free to download and use, including its browser connector and word-processor plugins. The only paid feature is extra cloud storage if you want to sync more than 300 MB of PDFs across devices."
+    },
+    {
+      "question": "Can I migrate my Mendeley library to Zotero?",
+      "answer": "Yes. Zotero has a built-in Mendeley importer that transfers your references and most metadata. Check your PDF attachments after the import to make sure everything carried over."
+    },
+    {
+      "question": "Does Mendeley still have a desktop app?",
+      "answer": "Mendeley Desktop remains available for existing users but is no longer offered for new downloads. New users are directed to the web-based Mendeley Reference Manager."
+    },
+    {
+      "question": "Which tool is better for collaborative literature reviews?",
+      "answer": "Zotero, because unlimited people can join a shared group library at no cost. Mendeley also supports groups, but Zotero's sharing model is more generous."
+    },
+    {
+      "question": "Do both tools support APA 7th Edition?",
+      "answer": "Yes. Both Zotero and Mendeley support APA 7th Edition citation styles. Zotero's community-maintained style repository tends to receive updates faster."
+    }
+  ],
+  "author_note": "For a standard thesis literature review in psychology or neuroscience, Zotero is the tool I recommend first. It costs nothing, plays well with every major word processor, and scales from a 30-source course paper to a 300-source systematic review without friction.",
+  "affiliate_disclosure": "Some links on this page may be affiliate links. We only recommend tools we have tested and believe in. Affiliate commissions help support this site at no extra cost to you.",
+  "author_box": {
+    "name": "Bernardo Dias",
+    "role": "Founder & Researcher",
+    "credentials": "Graduate researcher in neuroscience, specialising in olfactory perception (fMRI & olfactometry)",
+    "bio": "I study olfactory processing using fMRI and custom olfactometers, and I spend the rest of my time programming, analysing data, and reviewing research tools."
+  },
+  "source_urls": [
+    "https://www.zotero.org/",
+    "https://www.mendeley.com/"
+  ],
+  "last_updated": "2026-03-16"
+}

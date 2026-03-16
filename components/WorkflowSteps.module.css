@@ -1,0 +1,64 @@
+.list {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-xl) 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  counter-reset: none;
+  position: relative;
+}
+
+/* Vertical connecting line */
+.list::before {
+  content: "";
+  position: absolute;
+  left: 17px;
+  top: 28px;
+  bottom: 28px;
+  width: 1.5px;
+  background: var(--color-border);
+}
+
+.step {
+  display: flex;
+  gap: var(--space-lg);
+  align-items: flex-start;
+  padding: var(--space-md) 0;
+  position: relative;
+}
+
+.number {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--color-accent);
+  color: white;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 0 0 4px var(--color-bg);
+}
+
+.action {
+  font-size: var(--text-base);
+  margin: 0;
+  line-height: 1.55;
+  padding-top: 0.4em;
+}
+
+.tool {
+  display: inline-block;
+  margin-top: var(--space-xs);
+  font-size: var(--text-xs);
+  color: var(--color-accent);
+  font-weight: 600;
+  background: var(--color-accent-light);
+  padding: 0.15em 0.5em;
+  border-radius: var(--radius-sm);
+}

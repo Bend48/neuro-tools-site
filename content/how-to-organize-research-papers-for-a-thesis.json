@@ -1,0 +1,263 @@
+{
+  "slug": "how-to-organize-research-papers-for-a-thesis",
+  "primary_keyword": "how to organize research papers for a thesis",
+  "secondary_keywords": [
+    "organize thesis references",
+    "research paper organization system",
+    "thesis literature management",
+    "zotero thesis workflow"
+  ],
+  "title": "How to Organize Research Papers for a Thesis",
+  "meta_title": "How to Organize Research Papers for a Thesis (2026)",
+  "meta_description": "A practical step-by-step workflow for organizing research papers during a psychology or neuroscience thesis using Zotero, Notion, and Obsidian.",
+  "page_type": "workflow",
+  "intro_summary": "The best system for organizing thesis papers combines a reference manager for collecting and citing sources with a note-taking tool for synthesizing ideas. We recommend Zotero for references and either Notion or Obsidian for synthesis notes, depending on whether you need collaboration or deep linking.",
+  "audience": "Psychology and neuroscience students writing an undergraduate or graduate thesis",
+  "intent_type": "informational",
+  "top_picks": {
+    "overall": {
+      "tool_name": "Zotero",
+      "reason": "Free, reliable reference management with tagging, collections, and citation support — the backbone of any thesis organization system."
+    },
+    "budget": {
+      "tool_name": "Zotero",
+      "reason": "Completely free for collecting, tagging, and citing. Pair with Obsidian (also free) for a zero-cost workflow."
+    },
+    "power_user": {
+      "tool_name": "Notion",
+      "reason": "Databases, task tracking, and collaboration features make it the most versatile option for managing a complex thesis project."
+    }
+  },
+  "comparison_rows": [
+    {
+      "tool": "Zotero",
+      "best_for": "Collecting, tagging, and citing research papers",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "iOS",
+        "Android"
+      ],
+      "strength": "Browser connector, collections, tags, and citation plugins cover the full reference lifecycle",
+      "weakness": "Not designed for synthesis notes or thesis project management",
+      "my_pick": "yes",
+      "source_url": "https://www.zotero.org/"
+    },
+    {
+      "tool": "Obsidian",
+      "best_for": "Building linked synthesis notes and a personal knowledge base",
+      "price": "Free (personal)",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "iOS",
+        "Android"
+      ],
+      "strength": "Local-first Markdown notes with bidirectional links and graph view for mapping ideas",
+      "weakness": "No built-in collaboration; sync requires a paid add-on or third-party tool",
+      "my_pick": "conditional",
+      "source_url": "https://obsidian.md/"
+    },
+    {
+      "tool": "Notion",
+      "best_for": "Thesis project management with databases, timelines, and team collaboration",
+      "price": "Free (personal); Plus from $10/mo",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "strength": "Databases turn a reading list into a trackable, filterable thesis dashboard",
+      "weakness": "Requires an internet connection; notes are in a proprietary format",
+      "my_pick": "conditional",
+      "source_url": "https://www.notion.com/notes"
+    }
+  ],
+  "tool_cards": [
+    {
+      "tool_name": "Zotero",
+      "best_for": "The core of your thesis paper organization — collecting, tagging, and citing every source",
+      "pros": [
+        "Browser connector saves papers from Google Scholar, PsycINFO, and PubMed in one click",
+        "Collections and sub-collections let you organize by thesis chapter, theme, or methodology",
+        "Tags add a second layer of organization — label papers by study type (RCT, meta-analysis, qualitative) for fast filtering",
+        "Free sync keeps your library accessible across devices",
+        "Word, LibreOffice, and Google Docs plugins handle citation and bibliography generation"
+      ],
+      "cons": [
+        "Not built for writing synthesis notes — you need a companion tool for that",
+        "Cloud storage limited to 300 MB on the free tier",
+        "Interface is functional but visually dated"
+      ],
+      "pricing": "Free (300 MB cloud); paid plans from $20/yr for extra storage",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "iOS",
+        "Android"
+      ],
+      "learning_curve": "medium",
+      "source_url": "https://www.zotero.org/",
+      "your_verdict": "The essential first tool in any thesis workflow. Install it on day one and use it to capture every paper you read."
+    },
+    {
+      "tool_name": "Obsidian",
+      "best_for": "Building a personal knowledge base of linked literature notes and thesis ideas",
+      "pros": [
+        "Plain Markdown files stored locally — private, offline-capable, and future-proof",
+        "Bidirectional links and graph view let you visualize how papers and concepts connect",
+        "Community plugins connect Obsidian to Zotero for pulling references and annotations",
+        "Canvas feature provides a visual workspace for mapping thesis arguments"
+      ],
+      "cons": [
+        "No built-in collaboration — not ideal for shared projects without workarounds",
+        "Sync across devices requires Obsidian Sync (paid) or a manual solution",
+        "Steeper learning curve if you want to use advanced plugins and templates"
+      ],
+      "pricing": "Free for personal use; Obsidian Sync $4/mo",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "iOS",
+        "Android"
+      ],
+      "learning_curve": "medium",
+      "source_url": "https://obsidian.md/",
+      "your_verdict": "The best companion to Zotero for solo thesis writers who want their notes to grow into a lasting knowledge base."
+    },
+    {
+      "tool_name": "Notion",
+      "best_for": "Students who want to manage their thesis project — readings, tasks, meetings, and notes — in one workspace",
+      "pros": [
+        "Databases let you build a reading tracker with status, theme, and relevance properties",
+        "Turn notes into tasks to track revisions, advisor feedback, and chapter deadlines",
+        "Real-time collaboration is built in — share your thesis dashboard with your advisor",
+        "Connected workspace keeps everything from meeting notes to literature summaries in one place"
+      ],
+      "cons": [
+        "Requires an internet connection for most features",
+        "Proprietary format — exporting to Markdown loses some database structure",
+        "Can feel over-engineered if you only need simple literature notes"
+      ],
+      "pricing": "Free (personal); Plus from $10/mo for teams",
+      "platform": [
+        "Windows",
+        "macOS",
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "learning_curve": "medium",
+      "source_url": "https://www.notion.com/notes",
+      "your_verdict": "Choose Notion over Obsidian if you need to share your thesis workspace with an advisor or co-authors and want task management built in."
+    }
+  ],
+  "verdict_by_use_case": [
+    {
+      "use_case": "You are a solo thesis writer who wants a simple, free system",
+      "recommended_tool": "Zotero",
+      "reason": "Zotero handles collection, tagging, and citation at no cost. Pair it with Obsidian for synthesis notes and you have a complete free workflow."
+    },
+    {
+      "use_case": "You want deep linking between literature notes and concept maps",
+      "recommended_tool": "Obsidian",
+      "reason": "Bidirectional links and graph view are designed for exactly this kind of knowledge work."
+    },
+    {
+      "use_case": "You need to share your thesis progress with an advisor or committee",
+      "recommended_tool": "Notion",
+      "reason": "Real-time collaboration and database views make it easy to give your advisor visibility into your progress."
+    },
+    {
+      "use_case": "You are managing a large literature set (100+ papers) across multiple thesis chapters",
+      "recommended_tool": "Zotero",
+      "reason": "Collections, sub-collections, and tags scale well for large libraries and make chapter-specific retrieval straightforward."
+    }
+  ],
+  "workflow_steps": [
+    {
+      "step": 1,
+      "action": "Install Zotero and the browser connector. Create a top-level collection for your thesis and sub-collections for each chapter or theme.",
+      "recommended_tool": "Zotero"
+    },
+    {
+      "step": 2,
+      "action": "Save every paper you encounter using the browser connector — capture from Google Scholar, PsycINFO, PubMed, or journal sites.",
+      "recommended_tool": "Zotero"
+    },
+    {
+      "step": 3,
+      "action": "Tag each paper with metadata that matters to your thesis: study type (RCT, qualitative, meta-analysis), population, and relevance level.",
+      "recommended_tool": "Zotero"
+    },
+    {
+      "step": 4,
+      "action": "Read and annotate PDFs in Zotero's built-in reader. Highlight key claims, methods, and findings with color-coded annotations.",
+      "recommended_tool": "Zotero"
+    },
+    {
+      "step": 5,
+      "action": "For each paper, write a synthesis note in Obsidian or Notion that captures the main argument, your critique, and how it connects to your thesis.",
+      "recommended_tool": "Obsidian"
+    },
+    {
+      "step": 6,
+      "action": "Link synthesis notes to concept notes (e.g., 'working memory', 'CBT efficacy') so themes emerge across your reading.",
+      "recommended_tool": "Obsidian"
+    },
+    {
+      "step": 7,
+      "action": "If using Notion, build a master reading database with properties for chapter, status, and key takeaway — filter by chapter when writing each section.",
+      "recommended_tool": "Notion"
+    },
+    {
+      "step": 8,
+      "action": "When writing, use Zotero's Word or Google Docs plugin to insert citations directly from your library. Your bibliography generates automatically.",
+      "recommended_tool": "Zotero"
+    }
+  ],
+  "faq_items": [
+    {
+      "question": "Do I need both a reference manager and a note-taking app?",
+      "answer": "For a thesis, yes. A reference manager like Zotero handles the mechanical side — collecting, tagging, and citing. A note-taking app like Obsidian or Notion is where you do the intellectual work of synthesis and argument development."
+    },
+    {
+      "question": "Should I use Notion or Obsidian for thesis notes?",
+      "answer": "Use Obsidian if you value local ownership, offline access, and deep linking between notes. Use Notion if you need collaboration, database views, and integrated task management. Both work well alongside Zotero."
+    },
+    {
+      "question": "How should I structure my Zotero library for a thesis?",
+      "answer": "Create a top-level collection for the thesis, then sub-collections for each chapter or major theme. Use tags for cross-cutting categories like study type, population, or relevance. This lets you view papers by chapter or by theme as needed."
+    },
+    {
+      "question": "What if I have already been saving papers without any system?",
+      "answer": "Import everything into Zotero — it can pull metadata from PDFs and DOIs. Then spend a few hours tagging and sorting into collections. The upfront investment pays off quickly once you start writing."
+    },
+    {
+      "question": "Can Obsidian pull annotations from Zotero?",
+      "answer": "Yes. Community plugins like Zotero Integration let you import highlights and notes from Zotero directly into Obsidian, creating a linked literature note for each paper automatically."
+    }
+  ],
+  "author_note": "This workflow is what I wish someone had shown me at the start of my thesis. The combination of Zotero for references and Obsidian for synthesis notes turned chaotic reading into a system that made the writing phase dramatically easier.",
+  "affiliate_disclosure": "Some links on this page may be affiliate links. We only recommend tools we have tested and believe in. Affiliate commissions help support this site at no extra cost to you.",
+  "author_box": {
+    "name": "Bernardo Dias",
+    "role": "Founder & Researcher",
+    "credentials": "Graduate researcher in neuroscience, specialising in olfactory perception (fMRI & olfactometry)",
+    "bio": "I study olfactory processing using fMRI and custom olfactometers, and I spend the rest of my time programming, analysing data, and reviewing research tools."
+  },
+  "source_urls": [
+    "https://www.zotero.org/",
+    "https://www.notion.com/notes",
+    "https://www.notion.com/help/intro-to-databases",
+    "https://obsidian.md/"
+  ],
+  "last_updated": "2026-03-16"
+}

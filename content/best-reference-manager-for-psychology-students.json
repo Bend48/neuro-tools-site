@@ -1,0 +1,273 @@
+{
+  "slug": "best-reference-manager-for-psychology-students",
+  "primary_keyword": "best reference manager for psychology students",
+  "secondary_keywords": [
+    "zotero for psychology students",
+    "mendeley vs zotero for literature review",
+    "best citation manager for APA"
+  ],
+  "title": "Best Reference Manager for Psychology Students",
+  "meta_title": "Best Reference Manager for Psychology Students (2026)",
+  "meta_description": "Compare the best citation and reference tools for psychology students, including Zotero, Mendeley, and Paperpile.",
+  "page_type": "roundup",
+  "intro_summary": "Zotero is the best choice for most psychology students because it is flexible, reliable, and strong enough for literature-review workflows without becoming overly complex. It handles APA formatting out of the box and integrates smoothly with Google Docs and Word.",
+  "audience": "Psychology and neuroscience students, thesis writers, and early-stage researchers",
+  "intent_type": "commercial",
+  "top_picks": {
+    "overall": {
+      "tool_name": "Zotero",
+      "reason": "Free, flexible, and excellent APA support — the best all-around choice for most students."
+    },
+    "budget": {
+      "tool_name": "Zotero",
+      "reason": "Completely free with generous local storage and optional paid cloud sync."
+    },
+    "power_user": {
+      "tool_name": "Paperpile",
+      "reason": "Fastest PDF annotation workflow and tight Google Docs integration for collaborative writing."
+    }
+  },
+  "comparison_rows": [
+    {
+      "tool": "Zotero",
+      "best_for": "Most psychology students",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "strength": "Flexible citation and library management with strong community plugins",
+      "weakness": "Interface feels dated compared to newer tools",
+      "my_pick": "yes",
+      "source_url": "https://www.zotero.org/"
+    },
+    {
+      "tool": "Mendeley",
+      "best_for": "Elsevier-heavy researchers",
+      "price": "Free (basic)",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "iOS",
+        "Android"
+      ],
+      "strength": "Built-in social network for discovering researchers and papers",
+      "weakness": "Elsevier ownership raises data-privacy concerns; limited plugin ecosystem",
+      "my_pick": "conditional",
+      "source_url": "https://www.mendeley.com/"
+    },
+    {
+      "tool": "Paperpile",
+      "best_for": "Google Workspace power users",
+      "price": "$2.99/mo (student)",
+      "platforms": [
+        "Web",
+        "iOS",
+        "Android"
+      ],
+      "strength": "Fastest PDF annotation and Google Docs citation plugin",
+      "weakness": "Paid-only; no desktop app",
+      "my_pick": "conditional",
+      "source_url": "https://paperpile.com/"
+    },
+    {
+      "tool": "EndNote",
+      "best_for": "Institutional users with site licenses",
+      "price": "$274 (one-time) or institutional",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "strength": "Deep Word integration and powerful deduplication",
+      "weakness": "Expensive, steep learning curve, clunky interface",
+      "my_pick": "no",
+      "source_url": "https://endnote.com/"
+    }
+  ],
+  "tool_cards": [
+    {
+      "tool_name": "Zotero",
+      "best_for": "Most psychology students writing APA papers",
+      "pros": [
+        "Completely free and open-source",
+        "Strong browser connector captures metadata from PsycINFO and Google Scholar",
+        "Excellent tagging and collections for organising by course or thesis chapter",
+        "Large plugin ecosystem (Better BibTeX, Zotfile, ZotMoov)"
+      ],
+      "cons": [
+        "Interface is functional but not visually modern",
+        "Cloud storage limited to 300 MB on the free tier",
+        "Mobile experience is basic"
+      ],
+      "pricing": "Free (300 MB cloud); paid plans from $20/yr for extra storage",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "learning_curve": "medium",
+      "source_url": "https://www.zotero.org/",
+      "your_verdict": "The best default for most psychology students. Install the browser connector, set your default style to APA 7th, and you are ready to go."
+    },
+    {
+      "tool_name": "Mendeley",
+      "best_for": "Students working with Elsevier journals",
+      "pros": [
+        "Free tier is generous with 2 GB cloud storage",
+        "Mendeley Cite plugin for Word is straightforward",
+        "Built-in research feed suggests related papers"
+      ],
+      "cons": [
+        "Owned by Elsevier — data-privacy concerns for some users",
+        "Plugin ecosystem is much smaller than Zotero",
+        "Desktop app has been deprecated in favour of the web Reference Manager"
+      ],
+      "pricing": "Free (2 GB); institutional plans available",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "iOS",
+        "Android"
+      ],
+      "learning_curve": "low",
+      "source_url": "https://www.mendeley.com/",
+      "your_verdict": "A solid option if your department already uses it, but Zotero offers more flexibility for most students."
+    },
+    {
+      "tool_name": "Paperpile",
+      "best_for": "Google Workspace power users who annotate PDFs heavily",
+      "pros": [
+        "Fastest PDF annotation workflow in any reference manager",
+        "Google Docs citation plugin is exceptionally smooth",
+        "Clean, modern interface with minimal learning curve"
+      ],
+      "cons": [
+        "No free tier — $2.99/mo for students",
+        "No desktop app; requires an internet connection",
+        "Smaller community than Zotero"
+      ],
+      "pricing": "$2.99/mo (student); $4.99/mo (academic)",
+      "platform": [
+        "Web",
+        "iOS",
+        "Android"
+      ],
+      "learning_curve": "low",
+      "source_url": "https://paperpile.com/",
+      "your_verdict": "Worth the cost if you live in Google Docs and annotate dozens of PDFs per week."
+    },
+    {
+      "tool_name": "EndNote",
+      "best_for": "Researchers at institutions with site licenses",
+      "pros": [
+        "Deep Microsoft Word integration",
+        "Powerful deduplication and library-management tools",
+        "Long track record in academic publishing"
+      ],
+      "cons": [
+        "Expensive without an institutional license ($274 one-time)",
+        "Steep learning curve compared to modern alternatives",
+        "Interface feels sluggish on large libraries"
+      ],
+      "pricing": "$274 (one-time purchase) or institutional license",
+      "platform": [
+        "Windows",
+        "macOS"
+      ],
+      "learning_curve": "high",
+      "source_url": "https://endnote.com/",
+      "your_verdict": "Only recommended if your university provides it free. Otherwise, Zotero covers the same ground at no cost."
+    }
+  ],
+  "verdict_by_use_case": [
+    {
+      "use_case": "You want a free, flexible tool for APA papers",
+      "recommended_tool": "Zotero",
+      "reason": "Best balance of cost and capability — handles everything from coursework to a thesis."
+    },
+    {
+      "use_case": "You write collaboratively in Google Docs",
+      "recommended_tool": "Paperpile",
+      "reason": "The Google Docs citation plugin is the smoothest available."
+    },
+    {
+      "use_case": "Your department uses Elsevier heavily",
+      "recommended_tool": "Mendeley",
+      "reason": "Tight integration with Elsevier databases and institutional recommendations."
+    },
+    {
+      "use_case": "Your university provides an institutional license",
+      "recommended_tool": "EndNote",
+      "reason": "Powerful features at no personal cost — worth using if already available."
+    }
+  ],
+  "workflow_steps": [
+    {
+      "step": 1,
+      "action": "Install your chosen reference manager and the browser connector extension.",
+      "recommended_tool": "Zotero"
+    },
+    {
+      "step": 2,
+      "action": "Set your default citation style to APA 7th Edition.",
+      "recommended_tool": "Zotero"
+    },
+    {
+      "step": 3,
+      "action": "Create collections or folders for each course, project, or thesis chapter."
+    },
+    {
+      "step": 4,
+      "action": "Save papers from PsycINFO, Google Scholar, or PubMed using the browser connector.",
+      "recommended_tool": "Zotero"
+    },
+    {
+      "step": 5,
+      "action": "Tag each paper by method (e.g., RCT, meta-analysis) and topic area for easy retrieval."
+    },
+    {
+      "step": 6,
+      "action": "Install the Word or Google Docs plugin and insert citations as you write."
+    }
+  ],
+  "faq_items": [
+    {
+      "question": "Is Zotero better than Mendeley for psychology students?",
+      "answer": "For most students, Zotero is easier to recommend because it is free, open-source, and has a larger plugin ecosystem. Mendeley is a reasonable alternative if your department already uses it or you rely on Elsevier journals."
+    },
+    {
+      "question": "Can I switch from Mendeley to Zotero without losing my library?",
+      "answer": "Yes. Zotero can import Mendeley libraries directly via its built-in importer. The process takes a few minutes and preserves most metadata, though you should double-check PDF attachments afterwards."
+    },
+    {
+      "question": "Do I need to pay for Zotero?",
+      "answer": "No. Zotero is free to use. You only need to pay if you want more than 300 MB of cloud storage for syncing PDFs across devices. You can also sync PDFs for free using a service like Google Drive with the ZotFile or ZotMoov plugin."
+    },
+    {
+      "question": "Which reference manager has the best APA 7th Edition support?",
+      "answer": "All four tools support APA 7th Edition, but Zotero's community-maintained CSL styles are updated fastest and cover the widest range of edge cases."
+    },
+    {
+      "question": "Is Paperpile worth the cost for students?",
+      "answer": "If you write in Google Docs and annotate many PDFs weekly, the $2.99/mo student plan can save significant time. If you mostly use Word, Zotero's free plugin is just as effective."
+    }
+  ],
+  "author_note": "I tested all four tools over three semesters of graduate coursework. Zotero was the one I kept coming back to — not because it looked the best, but because it never got in my way.",
+  "affiliate_disclosure": "Some links on this page may be affiliate links. We only recommend tools we have tested and believe in. Affiliate commissions help support this site at no extra cost to you.",
+  "author_box": {
+    "name": "Bernardo Dias",
+    "role": "Founder & Researcher",
+    "credentials": "Graduate researcher in neuroscience, specialising in olfactory perception (fMRI & olfactometry)",
+    "bio": "I study olfactory processing using fMRI and custom olfactometers, and I spend the rest of my time programming, analysing data, and reviewing research tools."
+  },
+  "source_urls": [
+    "https://www.zotero.org/",
+    "https://www.mendeley.com/",
+    "https://paperpile.com/",
+    "https://endnote.com/"
+  ],
+  "last_updated": "2026-03-15"
+}
